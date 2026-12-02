@@ -11,8 +11,8 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    tipjar: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    tipjar: "0x674D204D8D5b53E7e056D7bd1e250b95fE3fed72" as `0x${string}` | "",
+    feeVault: "0xffAec3C9b99AC404682eE309c74C6cf832EbdcF9" as `0x${string}` | "",
     /** The $TIP token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },

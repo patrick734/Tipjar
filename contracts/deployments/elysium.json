@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 15408925,
+  "owner": "0x453088ef2869F1eeB500FBCe1899f0c7801a187A",
+  "treasury": "0x453088ef2869F1eeB500FBCe1899f0c7801a187A",
+  "TipFeeVault": "0xffAec3C9b99AC404682eE309c74C6cf832EbdcF9",
+  "Tipjar": "0x674D204D8D5b53E7e056D7bd1e250b95fE3fed72",
+  "cutBps": 200,
+  "minTip": "1000000000000000"
+}
